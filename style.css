@@ -1,0 +1,25 @@
+body{
+    background-color:white;
+    text-align: center;
+    padding: 100px;
+}
+
+.container{
+    text-align: center;
+    padding: 30px;
+}
+.heading{
+    color: blue;
+    font-size: 50px;
+    margin-bottom: 30px;
+}
+.caption{
+    font-size: 60px;
+    font-weight: bold;
+}
+.Button:hover{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    border-radius: 20px;
+}
